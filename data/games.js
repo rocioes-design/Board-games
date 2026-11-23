@@ -1,6 +1,6 @@
 window.BOARD_GAMES = {
   "source": "boardgamegeek",
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "games": [
     {
       "rank": 1,
@@ -118,7 +118,7 @@ window.BOARD_GAMES = {
       "image": "assets/covers/187645.jpg",
       "description": "Star Wars: Rebellion is a board game of epic conflict between the Galactic Empire and Rebel Alliance for two to four players.",
       "rating": 8.42,
-      "weight": 3.75,
+      "weight": 3.76,
       "bestPlayers": "2",
       "imageSource": "https://cf.geekdo-images.com/7SrPNGBKg9IIsP4UQpOi8g__original/img/GKueTbkCk2Ramf6ai8mDj-BP6cI=/0x0/filters:format(jpeg)/pic4325841.jpg"
     },
@@ -141,8 +141,8 @@ window.BOARD_GAMES = {
       "year": 2020,
       "image": "assets/covers/291457.jpg",
       "description": "Gloomhaven: Jaws of the Lion is a standalone game that takes place before the events of Gloomhaven.",
-      "rating": 8.35,
-      "weight": 3.65,
+      "rating": 8.34,
+      "weight": 3.64,
       "bestPlayers": "2",
       "imageSource": "https://cf.geekdo-images.com/_HhIdavYW-hid20Iq3hhmg__original/img/PBzsLRqNKQKJxGnzpb7o3qLWPQM=/0x0/filters:format(jpeg)/pic5055631.jpg"
     },
@@ -298,7 +298,7 @@ window.BOARD_GAMES = {
       "image": "assets/covers/167355.jpg",
       "description": "Playing Nemesis will take you into the heart of sci-fi survival horror in all its terror.",
       "rating": 8.24,
-      "weight": 3.5,
+      "weight": 3.49,
       "bestPlayers": "4-5",
       "imageSource": "https://cf.geekdo-images.com/4KSmlm59w0GwLIlgDnJDAQ__original/img/f0VmAKrPrMRQOUcOJHekRvuysDE=/0x0/filters:format(png)/pic8211747.png"
     },
@@ -340,6 +340,18 @@ window.BOARD_GAMES = {
     },
     {
       "rank": 29,
+      "id": 312484,
+      "name": "Lost Ruins of Arnak",
+      "year": 2020,
+      "image": "assets/covers/312484.jpg",
+      "description": "On an uninhabited island in uncharted seas, explorers have found traces of a great civilization.",
+      "rating": 8.09,
+      "weight": 2.94,
+      "bestPlayers": "3",
+      "imageSource": "https://cf.geekdo-images.com/6GqH14TJJhza86BX5HCLEQ__original/img/CXqwimJPonWy1oyXEMgPN_ZVmUI=/0x0/filters:format(jpeg)/pic5674958.jpg"
+    },
+    {
+      "rank": 30,
       "id": 124361,
       "name": "Concordia",
       "year": 2013,
@@ -351,25 +363,13 @@ window.BOARD_GAMES = {
       "imageSource": "https://cf.geekdo-images.com/CzwSm8i7tkLz6cBnrILZBg__original/img/BhJ3sB3uk-eSdR1iW4EP3cu0Wi0=/0x0/filters:format(jpeg)/pic3453267.jpg"
     },
     {
-      "rank": 30,
-      "id": 312484,
-      "name": "Lost Ruins of Arnak",
-      "year": 2020,
-      "image": "assets/covers/312484.jpg",
-      "description": "On an uninhabited island in uncharted seas, explorers have found traces of a great civilization.",
-      "rating": 8.09,
-      "weight": 2.93,
-      "bestPlayers": "3",
-      "imageSource": "https://cf.geekdo-images.com/6GqH14TJJhza86BX5HCLEQ__original/img/CXqwimJPonWy1oyXEMgPN_ZVmUI=/0x0/filters:format(jpeg)/pic5674958.jpg"
-    },
-    {
       "rank": 31,
       "id": 341169,
       "name": "Great Western Trail: Second Edition",
       "year": 2021,
       "image": "assets/covers/341169.jpg",
       "description": "America in the 19th century: You are a rancher and repeatedly herd your cattle from Texas to Kansas City, where you send them off by train.",
-      "rating": 8.26,
+      "rating": 8.25,
       "weight": 3.7,
       "bestPlayers": "3",
       "imageSource": "https://cf.geekdo-images.com/gDn7AhrDlmfCLSz9ZqoNFQ__original/img/yecB1xO32nnjBAyskVOTq9LBuLo=/0x0/filters:format(jpeg)/pic5988511.jpg"
@@ -381,7 +381,7 @@ window.BOARD_GAMES = {
       "year": 2023,
       "image": "assets/covers/373106.jpg",
       "description": "Sky Team is a co-operative game, exclusively for two players, in which you play a pilot and co-pilot at the controls of an airliner.",
-      "rating": 8.1,
+      "rating": 8.11,
       "weight": 2.04,
       "bestPlayers": "2",
       "imageSource": "https://cf.geekdo-images.com/uXMeQzNenHb3zK7Hoa6b2w__original/img/mWOQnkpyYBorh_Y1-0Y2o-ew17k=/0x0/filters:format(jpeg)/pic7398904.jpg"
@@ -442,7 +442,7 @@ window.BOARD_GAMES = {
       "image": "assets/covers/192135.jpg",
       "description": "Too Many Bones comes loaded for bear by breaking into a new genre: the dice-builder RPG.",
       "rating": 8.27,
-      "weight": 3.87,
+      "weight": 3.88,
       "bestPlayers": "2",
       "imageSource": "https://cf.geekdo-images.com/wKwRk0wYBcrtLAfgn4PCdg__original/img/Wpp0vzsVe4HxXGUqiZ1hDvwAHZU=/0x0/filters:format(png)/pic6624445.png"
     },
@@ -544,18 +544,6 @@ window.BOARD_GAMES = {
     },
     {
       "rank": 46,
-      "id": 324856,
-      "name": "The Crew: Mission Deep Sea",
-      "year": 2021,
-      "image": "assets/covers/324856.jpg",
-      "description": "The Crew: Mission Deep Sea plunges players into a cooperative card game unlike any other.",
-      "rating": 8.03,
-      "weight": 2.06,
-      "bestPlayers": "4",
-      "imageSource": "https://cf.geekdo-images.com/VuBqZ1sMaDAVVHF_OEJP4g__original/img/jGWxczXC_VWZofeAmlO_DkB0hCI=/0x0/filters:format(jpeg)/pic5988903.jpg"
-    },
-    {
-      "rank": 47,
       "id": 390092,
       "name": "Ticket to Ride Legacy: Legends of the West",
       "year": 2023,
@@ -565,6 +553,18 @@ window.BOARD_GAMES = {
       "weight": 2.56,
       "bestPlayers": "4",
       "imageSource": "https://cf.geekdo-images.com/2H0pJddVJA3r6btqRNLG1g__original/img/q8N6sz7FIZkbXe_0d4RiIfM8aNU=/0x0/filters:format(png)/pic7541330.png"
+    },
+    {
+      "rank": 47,
+      "id": 324856,
+      "name": "The Crew: Mission Deep Sea",
+      "year": 2021,
+      "image": "assets/covers/324856.jpg",
+      "description": "The Crew: Mission Deep Sea plunges players into a cooperative card game unlike any other.",
+      "rating": 8.03,
+      "weight": 2.06,
+      "bestPlayers": "4",
+      "imageSource": "https://cf.geekdo-images.com/VuBqZ1sMaDAVVHF_OEJP4g__original/img/jGWxczXC_VWZofeAmlO_DkB0hCI=/0x0/filters:format(jpeg)/pic5988903.jpg"
     },
     {
       "rank": 48,
@@ -580,18 +580,6 @@ window.BOARD_GAMES = {
     },
     {
       "rank": 49,
-      "id": 366013,
-      "name": "Heat: Pedal to the Metal",
-      "year": 2022,
-      "image": "assets/covers/366013.jpg",
-      "description": "Based on simple and intuitive hand management, Heat: Pedal to the Metal puts players in the driver's seat of intense car races, jockeying for position to cross the finish line…",
-      "rating": 7.99,
-      "weight": 2.2,
-      "bestPlayers": "5-6",
-      "imageSource": "https://cf.geekdo-images.com/-vOrd4bOspibyohYExLqWg__original/img/iXU8a9WaVlwrkiEiOxWN06y9y5g=/0x0/filters:format(png)/pic6940449.png"
-    },
-    {
-      "rank": 50,
       "id": 436217,
       "name": "The Lord of the Rings: Fate of the Fellowship",
       "year": 2025,
@@ -601,6 +589,18 @@ window.BOARD_GAMES = {
       "weight": 3.11,
       "bestPlayers": "3",
       "imageSource": "https://cf.geekdo-images.com/scw36iBIad7l-rGzxPGcGg__original/img/JZKAg-ETtE7z3YbgSMPd242rCqE=/0x0/filters:format(png)/pic8662670.png"
+    },
+    {
+      "rank": 50,
+      "id": 366013,
+      "name": "Heat: Pedal to the Metal",
+      "year": 2022,
+      "image": "assets/covers/366013.jpg",
+      "description": "Based on simple and intuitive hand management, Heat: Pedal to the Metal puts players in the driver's seat of intense car races, jockeying for position to cross the finish line…",
+      "rating": 7.99,
+      "weight": 2.2,
+      "bestPlayers": "5-6",
+      "imageSource": "https://cf.geekdo-images.com/-vOrd4bOspibyohYExLqWg__original/img/iXU8a9WaVlwrkiEiOxWN06y9y5g=/0x0/filters:format(png)/pic6940449.png"
     },
     {
       "rank": 51,
@@ -681,7 +681,7 @@ window.BOARD_GAMES = {
       "year": 2023,
       "image": "assets/covers/383179.jpg",
       "description": "Age of Innovation is a standalone game set in the world of Terra Mystica.",
-      "rating": 8.42,
+      "rating": 8.41,
       "weight": 4.26,
       "bestPlayers": "4",
       "imageSource": "https://cf.geekdo-images.com/D1vrcFEptCEoD8Z6s_iRfw__original/img/1vY0K3wSqlYXq0JEylSI-7agxKs=/0x0/filters:format(jpeg)/pic7430993.jpg"
@@ -717,8 +717,8 @@ window.BOARD_GAMES = {
       "year": 2020,
       "image": "assets/covers/314040.jpg",
       "description": "1962 — The Cold War continues as a new threat looms on the horizon, a deadly new Soviet bioweapon, something called \"Project MEDUSA\".",
-      "rating": 8.33,
-      "weight": 3.19,
+      "rating": 8.32,
+      "weight": 3.18,
       "bestPlayers": "4",
       "imageSource": "https://cf.geekdo-images.com/y0x1zbkpUXjddzWWnhekYw__original/img/2VlfzwT4b8f1s2HqbilcjR-bM3I=/0x0/filters:format(jpeg)/pic5581457.jpg"
     },
@@ -729,7 +729,7 @@ window.BOARD_GAMES = {
       "year": 2022,
       "image": "assets/covers/240980.jpg",
       "description": "In the sleepy town of Ravenswood Bluff, a demon walks amongst you.",
-      "rating": 8.33,
+      "rating": 8.32,
       "weight": 3.01,
       "bestPlayers": "9-12",
       "imageSource": "https://cf.geekdo-images.com/HINb2nkFn5IiZxAlzQIs4g__original/img/e7izEwSmnBPiErsIF6hlWbgybBE=/0x0/filters:format(jpeg)/pic7009391.jpg"
@@ -778,7 +778,7 @@ window.BOARD_GAMES = {
       "image": "assets/covers/367966.jpg",
       "description": "Plunge into the modern era, where our planet's vast interconnected ocean scape is one of the last frontiers to discover and explore.",
       "rating": 8.21,
-      "weight": 2.93,
+      "weight": 2.94,
       "bestPlayers": "3",
       "imageSource": "https://cf.geekdo-images.com/wIbevITv9W79ELP8rEZoKA__original/img/41fYEG_IYb9ECcCO24Dk4dZUNT0=/0x0/filters:format(jpeg)/pic6996584.jpg"
     },
@@ -874,7 +874,7 @@ window.BOARD_GAMES = {
       "image": "assets/covers/380607.jpg",
       "description": "Kia ora, and welcome to Great Western Trail New Zealand! Towards the end of the 19th century, you established yourself as a runholder (owner of a sheep station) on the South…",
       "rating": 8.43,
-      "weight": 4,
+      "weight": 3.99,
       "bestPlayers": "3",
       "imageSource": "https://cf.geekdo-images.com/X4KaD6ADLW1ohOznNay7xg__original/img/HhxsLMIsz6Te567qXEbRBen4Sm8=/0x0/filters:format(png)/pic7350809.png"
     },
@@ -1024,18 +1024,6 @@ window.BOARD_GAMES = {
     },
     {
       "rank": 86,
-      "id": 200680,
-      "name": "Agricola (Revised Edition)",
-      "year": 2016,
-      "image": "assets/covers/200680.jpg",
-      "description": "Updated and streamlined for a new generation of players, Agricola, the award-winning and highly acclaimed game by Uwe Rosenberg, features a revised rulebook and gameplay, wood…",
-      "rating": 7.95,
-      "weight": 3.45,
-      "bestPlayers": "3-4",
-      "imageSource": "https://cf.geekdo-images.com/YCGWJMFwOI5efji2RJ2mSw__original/img/jC_He46LcIcKWU-kSwkYdr9Z45E=/0x0/filters:format(jpeg)/pic8093340.jpg"
-    },
-    {
-      "rank": 87,
       "id": 125153,
       "name": "The Gallerist",
       "year": 2015,
@@ -1045,6 +1033,18 @@ window.BOARD_GAMES = {
       "weight": 4.21,
       "bestPlayers": "3-4",
       "imageSource": "https://cf.geekdo-images.com/ie1GSt1XV04sXQXt-3O1UQ__original/img/59dZRZePEgtcupkRSA2zohZuHpM=/0x0/filters:format(png)/pic2503200.png"
+    },
+    {
+      "rank": 87,
+      "id": 200680,
+      "name": "Agricola (Revised Edition)",
+      "year": 2016,
+      "image": "assets/covers/200680.jpg",
+      "description": "Updated and streamlined for a new generation of players, Agricola, the award-winning and highly acclaimed game by Uwe Rosenberg, features a revised rulebook and gameplay, wood…",
+      "rating": 7.95,
+      "weight": 3.45,
+      "bestPlayers": "3-4",
+      "imageSource": "https://cf.geekdo-images.com/YCGWJMFwOI5efji2RJ2mSw__original/img/jC_He46LcIcKWU-kSwkYdr9Z45E=/0x0/filters:format(jpeg)/pic8093340.jpg"
     },
     {
       "rank": 88,
@@ -1065,7 +1065,7 @@ window.BOARD_GAMES = {
       "year": 2022,
       "image": "assets/covers/366161.jpg",
       "description": "Wingspan: Asia introduces the diverse and vibrant birds of the Asian continent.",
-      "rating": 8.21,
+      "rating": 8.2,
       "weight": 2.63,
       "bestPlayers": "2",
       "imageSource": "https://cf.geekdo-images.com/h1dRxq4lNMpuSUSGdgCmfA__original/img/MSX7waTxS81SiyxAmmCJFFWAl1I=/0x0/filters:format(jpeg)/pic7107431.jpg"
@@ -1120,18 +1120,6 @@ window.BOARD_GAMES = {
     },
     {
       "rank": 94,
-      "id": 209010,
-      "name": "Mechs vs. Minions",
-      "year": 2016,
-      "image": "assets/covers/209010.jpg",
-      "description": "Mechs vs. Minions is a cooperative tabletop campaign for 2-4 players.",
-      "rating": 7.94,
-      "weight": 2.45,
-      "bestPlayers": "4",
-      "imageSource": "https://cf.geekdo-images.com/n4J5LebMj0DQD016qW7ABw__original/img/KDP4s1942J-T52OEytY2VpUWZC0=/0x0/filters:format(jpeg)/pic3184103.jpg"
-    },
-    {
-      "rank": 95,
       "id": 28143,
       "name": "Race for the Galaxy",
       "year": 2007,
@@ -1141,6 +1129,18 @@ window.BOARD_GAMES = {
       "weight": 2.99,
       "bestPlayers": "2",
       "imageSource": "https://cf.geekdo-images.com/-DOqixs8uwKUvvWPKI4f9w__original/img/Vh-DCkTPa8OU45LaJdUywwhiYqE=/0x0/filters:format(jpeg)/pic5261714.jpg"
+    },
+    {
+      "rank": 95,
+      "id": 209010,
+      "name": "Mechs vs. Minions",
+      "year": 2016,
+      "image": "assets/covers/209010.jpg",
+      "description": "Mechs vs. Minions is a cooperative tabletop campaign for 2-4 players.",
+      "rating": 7.94,
+      "weight": 2.45,
+      "bestPlayers": "4",
+      "imageSource": "https://cf.geekdo-images.com/n4J5LebMj0DQD016qW7ABw__original/img/KDP4s1942J-T52OEytY2VpUWZC0=/0x0/filters:format(jpeg)/pic3184103.jpg"
     },
     {
       "rank": 96,
