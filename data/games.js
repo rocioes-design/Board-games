@@ -1,6 +1,6 @@
 window.BOARD_GAMES = {
   "source": "boardgamegeek",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "games": [
     {
       "rank": 1,
@@ -58,7 +58,7 @@ window.BOARD_GAMES = {
       "image": "assets/covers/397598.jpg",
       "description": "In Dune: Imperium Uprising, you want to continue to balance military might with political intrigue, wielding new tools in pursuit of victory.",
       "rating": 8.7,
-      "weight": 3.53,
+      "weight": 3.54,
       "bestPlayers": "4",
       "imageSource": "https://cf.geekdo-images.com/UVUkjMV_Q2paVUIUP30Vvw__original/img/BoUtCkd1NRO0bR1R5EwL51xIuXA=/0x0/filters:format(jpeg)/pic7664424.jpg"
     },
@@ -142,7 +142,7 @@ window.BOARD_GAMES = {
       "image": "assets/covers/291457.jpg",
       "description": "Gloomhaven: Jaws of the Lion is a standalone game that takes place before the events of Gloomhaven.",
       "rating": 8.34,
-      "weight": 3.64,
+      "weight": 3.65,
       "bestPlayers": "2",
       "imageSource": "https://cf.geekdo-images.com/_HhIdavYW-hid20Iq3hhmg__original/img/PBzsLRqNKQKJxGnzpb7o3qLWPQM=/0x0/filters:format(jpeg)/pic5055631.jpg"
     },
@@ -166,7 +166,7 @@ window.BOARD_GAMES = {
       "image": "assets/covers/418059.jpg",
       "description": "In SETI: Search for Extraterrestrial Intelligence, you lead a scientific institution tasked with searching for traces of life beyond planet Earth.",
       "rating": 8.41,
-      "weight": 3.84,
+      "weight": 3.85,
       "bestPlayers": "3",
       "imageSource": "https://cf.geekdo-images.com/_BUXOVRDU9g_eRwgpR5ZZw__original/img/28ob2JiASW8iX8XoVzp5Y25-h24=/0x0/filters:format(jpeg)/pic8160466.jpg"
     },
@@ -393,7 +393,7 @@ window.BOARD_GAMES = {
       "year": 2016,
       "image": "assets/covers/205637.jpg",
       "description": "Something evil stirs in Arkham, and only you can stop it. Blurring the traditional lines between role-playing and card game experiences, Arkham Horror: The Card Game is a…",
-      "rating": 8.12,
+      "rating": 8.11,
       "weight": 3.57,
       "bestPlayers": "2",
       "imageSource": "https://cf.geekdo-images.com/B5F5ulz0UivNgrI9Ky0euA__original/img/guEKCewM_2e5ugltSN3dTSwdZJI=/0x0/filters:format(jpeg)/pic3122349.jpg"
@@ -417,7 +417,7 @@ window.BOARD_GAMES = {
       "year": 2014,
       "image": "assets/covers/164928.jpg",
       "description": "During the medieval goings-on around Orléans, you must assemble a following of farmers, merchants, knights, monks, etc.",
-      "rating": 8.05,
+      "rating": 8.04,
       "weight": 3.01,
       "bestPlayers": "4",
       "imageSource": "https://cf.geekdo-images.com/nagl1li6kYt9elV9jbfVQw__original/img/Qn6vlBaTUaHNFsqohIUjd0EA4z0=/0x0/filters:format(jpeg)/pic6228507.jpg"
@@ -442,36 +442,12 @@ window.BOARD_GAMES = {
       "image": "assets/covers/192135.jpg",
       "description": "Too Many Bones comes loaded for bear by breaking into a new genre: the dice-builder RPG.",
       "rating": 8.27,
-      "weight": 3.88,
+      "weight": 3.87,
       "bestPlayers": "2",
       "imageSource": "https://cf.geekdo-images.com/wKwRk0wYBcrtLAfgn4PCdg__original/img/Wpp0vzsVe4HxXGUqiZ1hDvwAHZU=/0x0/filters:format(png)/pic6624445.png"
     },
     {
       "rank": 38,
-      "id": 266192,
-      "name": "Wingspan",
-      "year": 2019,
-      "image": "assets/covers/266192.jpg",
-      "description": "Wingspan is a competitive, medium-weight, card-driven, engine-building board game from Stonemaier Games.",
-      "rating": 7.99,
-      "weight": 2.48,
-      "bestPlayers": "3",
-      "imageSource": "https://cf.geekdo-images.com/yLZJCVLlIx4c7eJEWUNJ7w__original/img/cI782Zis9cT66j2MjSHKJGnFPNw=/0x0/filters:format(jpeg)/pic4458123.jpg"
-    },
-    {
-      "rank": 39,
-      "id": 96848,
-      "name": "Mage Knight Board Game",
-      "year": 2011,
-      "image": "assets/covers/96848.jpg",
-      "description": "In Mage Knight Board Game you become one of four powerful Mage Knights who explore and subdue an important peninsula of the Atlantean Empire.",
-      "rating": 8.08,
-      "weight": 4.38,
-      "bestPlayers": "1-2",
-      "imageSource": "https://cf.geekdo-images.com/DUO2hz9AlLOH8p9ED-lCWg__original/img/PDDH38Vf9NEB_4ODURxcJKNBfVQ=/0x0/filters:format(jpeg)/pic1083380.jpg"
-    },
-    {
-      "rank": 40,
       "id": 251247,
       "name": "Barrage",
       "year": 2019,
@@ -483,6 +459,30 @@ window.BOARD_GAMES = {
       "imageSource": "https://cf.geekdo-images.com/jEPmWvvYpqkWrKOzqIHFsg__original/img/rkHKwkUqpQC7PAGG7n2gbrcQiUY=/0x0/filters:format(png)/pic4336469.png"
     },
     {
+      "rank": 39,
+      "id": 266192,
+      "name": "Wingspan",
+      "year": 2019,
+      "image": "assets/covers/266192.jpg",
+      "description": "Wingspan is a competitive, medium-weight, card-driven, engine-building board game from Stonemaier Games.",
+      "rating": 7.99,
+      "weight": 2.48,
+      "bestPlayers": "3",
+      "imageSource": "https://cf.geekdo-images.com/yLZJCVLlIx4c7eJEWUNJ7w__original/img/cI782Zis9cT66j2MjSHKJGnFPNw=/0x0/filters:format(jpeg)/pic4458123.jpg"
+    },
+    {
+      "rank": 40,
+      "id": 96848,
+      "name": "Mage Knight Board Game",
+      "year": 2011,
+      "image": "assets/covers/96848.jpg",
+      "description": "In Mage Knight Board Game you become one of four powerful Mage Knights who explore and subdue an important peninsula of the Atlantean Empire.",
+      "rating": 8.08,
+      "weight": 4.38,
+      "bestPlayers": "1-2",
+      "imageSource": "https://cf.geekdo-images.com/DUO2hz9AlLOH8p9ED-lCWg__original/img/PDDH38Vf9NEB_4ODURxcJKNBfVQ=/0x0/filters:format(jpeg)/pic1083380.jpg"
+    },
+    {
       "rank": 41,
       "id": 321608,
       "name": "Hegemony: Lead Your Class to Victory",
@@ -490,7 +490,7 @@ window.BOARD_GAMES = {
       "image": "assets/covers/321608.jpg",
       "description": "Extended edition includes Crisis & Control expansion. The Nation is in disarray and a war is waging between the classes.",
       "rating": 8.34,
-      "weight": 4.26,
+      "weight": 4.27,
       "bestPlayers": "4",
       "imageSource": "https://cf.geekdo-images.com/DCLgJlrvB-EqL6A3WgQLMQ__original/img/vGpYcxjDBCOVcI0BcWOevspTQMQ=/0x0/filters:format(jpeg)/pic5715770.jpg"
     },
@@ -508,18 +508,6 @@ window.BOARD_GAMES = {
     },
     {
       "rank": 43,
-      "id": 521,
-      "name": "Crokinole",
-      "year": 1876,
-      "image": "assets/covers/521.jpg",
-      "description": "Crokinole is a traditional two- or four-player dexterity game, played on a circular wooden board, with 3 rings and an inner recessed 'bullseye'.",
-      "rating": 8.07,
-      "weight": 1.23,
-      "bestPlayers": "2 or 4",
-      "imageSource": "https://cf.geekdo-images.com/DOwZ7_Q1w68iBhARcDAxig__original/img/0E7UQ_sXErRusbZVixlIiN8MIJQ=/0x0/filters:format(jpeg)/pic8549797.jpg"
-    },
-    {
-      "rank": 44,
       "id": 365717,
       "name": "Clank!: Catacombs",
       "year": 2022,
@@ -531,7 +519,31 @@ window.BOARD_GAMES = {
       "imageSource": "https://cf.geekdo-images.com/cCLn9Mvb7jRSaZzHeUXhoQ__original/img/NK4hsA9nc-kdI07hR0Nc23dL_bk=/0x0/filters:format(jpeg)/pic6937913.jpg"
     },
     {
+      "rank": 44,
+      "id": 521,
+      "name": "Crokinole",
+      "year": 1876,
+      "image": "assets/covers/521.jpg",
+      "description": "Crokinole is a traditional two- or four-player dexterity game, played on a circular wooden board, with 3 rings and an inner recessed 'bullseye'.",
+      "rating": 8.07,
+      "weight": 1.23,
+      "bestPlayers": "2 or 4",
+      "imageSource": "https://cf.geekdo-images.com/DOwZ7_Q1w68iBhARcDAxig__original/img/0E7UQ_sXErRusbZVixlIiN8MIJQ=/0x0/filters:format(jpeg)/pic8549797.jpg"
+    },
+    {
       "rank": 45,
+      "id": 390092,
+      "name": "Ticket to Ride Legacy: Legends of the West",
+      "year": 2023,
+      "image": "assets/covers/390092.jpg",
+      "description": "In Ticket to Ride Legacy: Legends of the West, players embark on twelve journeys across North America as 19th century pioneers.",
+      "rating": 8.59,
+      "weight": 2.55,
+      "bestPlayers": "4",
+      "imageSource": "https://cf.geekdo-images.com/2H0pJddVJA3r6btqRNLG1g__original/img/q8N6sz7FIZkbXe_0d4RiIfM8aNU=/0x0/filters:format(png)/pic7541330.png"
+    },
+    {
+      "rank": 46,
       "id": 183394,
       "name": "Viticulture Essential Edition",
       "year": 2015,
@@ -543,19 +555,19 @@ window.BOARD_GAMES = {
       "imageSource": "https://cf.geekdo-images.com/l_PRU2lVlX9seScRFcvFlA__original/img/gDL7OZFlzoOFgU0VYlREs8P5hCQ=/0x0/filters:format(jpeg)/pic6500949.jpg"
     },
     {
-      "rank": 46,
-      "id": 390092,
-      "name": "Ticket to Ride Legacy: Legends of the West",
-      "year": 2023,
-      "image": "assets/covers/390092.jpg",
-      "description": "In Ticket to Ride Legacy: Legends of the West, players embark on twelve journeys across North America as 19th century pioneers.",
-      "rating": 8.6,
-      "weight": 2.56,
-      "bestPlayers": "4",
-      "imageSource": "https://cf.geekdo-images.com/2H0pJddVJA3r6btqRNLG1g__original/img/q8N6sz7FIZkbXe_0d4RiIfM8aNU=/0x0/filters:format(png)/pic7541330.png"
+      "rank": 47,
+      "id": 436217,
+      "name": "The Lord of the Rings: Fate of the Fellowship",
+      "year": 2025,
+      "image": "assets/covers/436217.jpg",
+      "description": "As members of The Fellowship and the allies who rise to aid them, you must embark on a journey that may either save or doom Middle-earth.",
+      "rating": 8.34,
+      "weight": 3.11,
+      "bestPlayers": "3",
+      "imageSource": "https://cf.geekdo-images.com/scw36iBIad7l-rGzxPGcGg__original/img/JZKAg-ETtE7z3YbgSMPd242rCqE=/0x0/filters:format(png)/pic8662670.png"
     },
     {
-      "rank": 47,
+      "rank": 48,
       "id": 324856,
       "name": "The Crew: Mission Deep Sea",
       "year": 2021,
@@ -567,7 +579,7 @@ window.BOARD_GAMES = {
       "imageSource": "https://cf.geekdo-images.com/VuBqZ1sMaDAVVHF_OEJP4g__original/img/jGWxczXC_VWZofeAmlO_DkB0hCI=/0x0/filters:format(jpeg)/pic5988903.jpg"
     },
     {
-      "rank": 48,
+      "rank": 49,
       "id": 199792,
       "name": "Everdell",
       "year": 2018,
@@ -577,18 +589,6 @@ window.BOARD_GAMES = {
       "weight": 2.84,
       "bestPlayers": "3",
       "imageSource": "https://cf.geekdo-images.com/fjE7V5LNq31yVEW_yuqI-Q__original/img/HQ1ti16wT9lqja5_h3gUfHUIcVI=/0x0/filters:format(png)/pic3918905.png"
-    },
-    {
-      "rank": 49,
-      "id": 436217,
-      "name": "The Lord of the Rings: Fate of the Fellowship",
-      "year": 2025,
-      "image": "assets/covers/436217.jpg",
-      "description": "As members of The Fellowship and the allies who rise to aid them, you must embark on a journey that may either save or doom Middle-earth.",
-      "rating": 8.34,
-      "weight": 3.11,
-      "bestPlayers": "3",
-      "imageSource": "https://cf.geekdo-images.com/scw36iBIad7l-rGzxPGcGg__original/img/JZKAg-ETtE7z3YbgSMPd242rCqE=/0x0/filters:format(png)/pic8662670.png"
     },
     {
       "rank": 50,
@@ -736,6 +736,18 @@ window.BOARD_GAMES = {
     },
     {
       "rank": 62,
+      "id": 367966,
+      "name": "Endeavor: Deep Sea",
+      "year": 2024,
+      "image": "assets/covers/367966.jpg",
+      "description": "Plunge into the modern era, where our planet's vast interconnected ocean scape is one of the last frontiers to discover and explore.",
+      "rating": 8.21,
+      "weight": 2.94,
+      "bestPlayers": "3",
+      "imageSource": "https://cf.geekdo-images.com/wIbevITv9W79ELP8rEZoKA__original/img/41fYEG_IYb9ECcCO24Dk4dZUNT0=/0x0/filters:format(jpeg)/pic6996584.jpg"
+    },
+    {
+      "rank": 63,
       "id": 295947,
       "name": "Cascadia",
       "year": 2021,
@@ -747,7 +759,7 @@ window.BOARD_GAMES = {
       "imageSource": "https://cf.geekdo-images.com/MjeJZfulbsM1DSV3DrGJYA__original/img/B374C04Eip7fmQBGJzgiOTp-jyQ=/0x0/filters:format(jpeg)/pic5100691.jpg"
     },
     {
-      "rank": 63,
+      "rank": 64,
       "id": 102794,
       "name": "Caverna: The Cave Farmers",
       "year": 2013,
@@ -759,7 +771,7 @@ window.BOARD_GAMES = {
       "imageSource": "https://cf.geekdo-images.com/EAqbd46lFxo-7GumlO8U4w__original/img/oNM6bkDbjww-7nKZX-WYYmPxRws=/0x0/filters:format(jpeg)/pic5598833.jpg"
     },
     {
-      "rank": 64,
+      "rank": 65,
       "id": 185343,
       "name": "Anachrony",
       "year": 2017,
@@ -769,18 +781,6 @@ window.BOARD_GAMES = {
       "weight": 4,
       "bestPlayers": "3",
       "imageSource": "https://cf.geekdo-images.com/31quLNzteInnevVRAABoow__original/img/3KfMPSj7jjhG0g5lQBsO-bn67D0=/0x0/filters:format(jpeg)/pic3499707.jpg"
-    },
-    {
-      "rank": 65,
-      "id": 367966,
-      "name": "Endeavor: Deep Sea",
-      "year": 2024,
-      "image": "assets/covers/367966.jpg",
-      "description": "Plunge into the modern era, where our planet's vast interconnected ocean scape is one of the last frontiers to discover and explore.",
-      "rating": 8.21,
-      "weight": 2.94,
-      "bestPlayers": "3",
-      "imageSource": "https://cf.geekdo-images.com/wIbevITv9W79ELP8rEZoKA__original/img/41fYEG_IYb9ECcCO24Dk4dZUNT0=/0x0/filters:format(jpeg)/pic6996584.jpg"
     },
     {
       "rank": 66,
@@ -1065,7 +1065,7 @@ window.BOARD_GAMES = {
       "year": 2022,
       "image": "assets/covers/366161.jpg",
       "description": "Wingspan: Asia introduces the diverse and vibrant birds of the Asian continent.",
-      "rating": 8.2,
+      "rating": 8.21,
       "weight": 2.63,
       "bestPlayers": "2",
       "imageSource": "https://cf.geekdo-images.com/h1dRxq4lNMpuSUSGdgCmfA__original/img/MSX7waTxS81SiyxAmmCJFFWAl1I=/0x0/filters:format(jpeg)/pic7107431.jpg"
@@ -1167,7 +1167,7 @@ window.BOARD_GAMES = {
       "imageSource": "https://cf.geekdo-images.com/98LnQShydr11OBKS46xY-Q__original/img/Q-ZkgnuBu9OTBr7J3qnqPjqamAE=/0x0/filters:format(jpeg)/pic5687013.jpg"
     },
     {
-      "rank": 98,
+      "rank": 99,
       "id": 157354,
       "name": "Five Tribes: The Djinns of Naqala",
       "year": 2014,
@@ -1179,7 +1179,7 @@ window.BOARD_GAMES = {
       "imageSource": "https://cf.geekdo-images.com/dmo-WD6HZHVUPrbVHunaTw__original/img/PS9HXrThM8Pepbd-cuA1tX8KCYU=/0x0/filters:format(jpeg)/pic2055255.jpg"
     },
     {
-      "rank": 100,
+      "rank": 101,
       "id": 230802,
       "name": "Azul",
       "year": 2017,
