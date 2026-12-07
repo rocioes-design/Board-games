@@ -1,6 +1,6 @@
 window.BOARD_GAMES = {
   "source": "boardgamegeek",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "games": [
     {
       "rank": 1,
@@ -166,7 +166,7 @@ window.BOARD_GAMES = {
       "image": "assets/covers/418059.jpg",
       "description": "In SETI: Search for Extraterrestrial Intelligence, you lead a scientific institution tasked with searching for traces of life beyond planet Earth.",
       "rating": 8.41,
-      "weight": 3.85,
+      "weight": 3.84,
       "bestPlayers": "3",
       "imageSource": "https://cf.geekdo-images.com/_BUXOVRDU9g_eRwgpR5ZZw__original/img/28ob2JiASW8iX8XoVzp5Y25-h24=/0x0/filters:format(jpeg)/pic8160466.jpg"
     },
@@ -177,8 +177,8 @@ window.BOARD_GAMES = {
       "year": 2024,
       "image": "assets/covers/338960.jpg",
       "description": "Slay the Spire: The Board Game is a co-operative deck-building, dungeon-crawling adventure.",
-      "rating": 8.61,
-      "weight": 2.9,
+      "rating": 8.6,
+      "weight": 2.91,
       "bestPlayers": "2",
       "imageSource": "https://cf.geekdo-images.com/PQzVclEoOQ_wr4e1V86kxA__original/img/KXOf1hP1cIJQLabKhZulWP-e9wI=/0x0/filters:format(png)/pic8157856.png"
     },
@@ -226,7 +226,7 @@ window.BOARD_GAMES = {
       "image": "assets/covers/182028.jpg",
       "description": "Through the Ages: A New Story of Civilization is the new edition of Through the Ages: A Story of Civilization, with many changes small and large to the game's cards over its…",
       "rating": 8.24,
-      "weight": 4.44,
+      "weight": 4.45,
       "bestPlayers": "3",
       "imageSource": "https://cf.geekdo-images.com/fVwPntkJKgaEo0rIC0RwpA__original/img/1jawNpljTXwnT4km_2CjGwoUPR8=/0x0/filters:format(jpeg)/pic2663291.jpg"
     },
@@ -250,7 +250,7 @@ window.BOARD_GAMES = {
       "image": "assets/covers/193738.jpg",
       "description": "America in the 19th century: You are a rancher and repeatedly herd your cattle from Texas to Kansas City, where you send them off by train.",
       "rating": 8.14,
-      "weight": 3.7,
+      "weight": 3.69,
       "bestPlayers": "3",
       "imageSource": "https://cf.geekdo-images.com/u1l0gH7sb_vnvDvoO_QHqA__original/img/2zv_XMQoPFWk9Dn0oS4JY1IeFzw=/0x0/filters:format(jpeg)/pic4887376.jpg"
     },
@@ -381,7 +381,7 @@ window.BOARD_GAMES = {
       "year": 2023,
       "image": "assets/covers/373106.jpg",
       "description": "Sky Team is a co-operative game, exclusively for two players, in which you play a pilot and co-pilot at the controls of an airliner.",
-      "rating": 8.11,
+      "rating": 8.1,
       "weight": 2.04,
       "bestPlayers": "2",
       "imageSource": "https://cf.geekdo-images.com/uXMeQzNenHb3zK7Hoa6b2w__original/img/mWOQnkpyYBorh_Y1-0Y2o-ew17k=/0x0/filters:format(jpeg)/pic7398904.jpg"
@@ -417,7 +417,7 @@ window.BOARD_GAMES = {
       "year": 2014,
       "image": "assets/covers/164928.jpg",
       "description": "During the medieval goings-on around Orléans, you must assemble a following of farmers, merchants, knights, monks, etc.",
-      "rating": 8.04,
+      "rating": 8.05,
       "weight": 3.01,
       "bestPlayers": "4",
       "imageSource": "https://cf.geekdo-images.com/nagl1li6kYt9elV9jbfVQw__original/img/Qn6vlBaTUaHNFsqohIUjd0EA4z0=/0x0/filters:format(jpeg)/pic6228507.jpg"
@@ -460,18 +460,6 @@ window.BOARD_GAMES = {
     },
     {
       "rank": 39,
-      "id": 266192,
-      "name": "Wingspan",
-      "year": 2019,
-      "image": "assets/covers/266192.jpg",
-      "description": "Wingspan is a competitive, medium-weight, card-driven, engine-building board game from Stonemaier Games.",
-      "rating": 7.99,
-      "weight": 2.48,
-      "bestPlayers": "3",
-      "imageSource": "https://cf.geekdo-images.com/yLZJCVLlIx4c7eJEWUNJ7w__original/img/cI782Zis9cT66j2MjSHKJGnFPNw=/0x0/filters:format(jpeg)/pic4458123.jpg"
-    },
-    {
-      "rank": 40,
       "id": 96848,
       "name": "Mage Knight Board Game",
       "year": 2011,
@@ -481,6 +469,18 @@ window.BOARD_GAMES = {
       "weight": 4.38,
       "bestPlayers": "1-2",
       "imageSource": "https://cf.geekdo-images.com/DUO2hz9AlLOH8p9ED-lCWg__original/img/PDDH38Vf9NEB_4ODURxcJKNBfVQ=/0x0/filters:format(jpeg)/pic1083380.jpg"
+    },
+    {
+      "rank": 40,
+      "id": 266192,
+      "name": "Wingspan",
+      "year": 2019,
+      "image": "assets/covers/266192.jpg",
+      "description": "Wingspan is a competitive, medium-weight, card-driven, engine-building board game from Stonemaier Games.",
+      "rating": 7.99,
+      "weight": 2.48,
+      "bestPlayers": "3",
+      "imageSource": "https://cf.geekdo-images.com/yLZJCVLlIx4c7eJEWUNJ7w__original/img/cI782Zis9cT66j2MjSHKJGnFPNw=/0x0/filters:format(jpeg)/pic4458123.jpg"
     },
     {
       "rank": 41,
@@ -532,30 +532,6 @@ window.BOARD_GAMES = {
     },
     {
       "rank": 45,
-      "id": 390092,
-      "name": "Ticket to Ride Legacy: Legends of the West",
-      "year": 2023,
-      "image": "assets/covers/390092.jpg",
-      "description": "In Ticket to Ride Legacy: Legends of the West, players embark on twelve journeys across North America as 19th century pioneers.",
-      "rating": 8.59,
-      "weight": 2.55,
-      "bestPlayers": "4",
-      "imageSource": "https://cf.geekdo-images.com/2H0pJddVJA3r6btqRNLG1g__original/img/q8N6sz7FIZkbXe_0d4RiIfM8aNU=/0x0/filters:format(png)/pic7541330.png"
-    },
-    {
-      "rank": 46,
-      "id": 183394,
-      "name": "Viticulture Essential Edition",
-      "year": 2015,
-      "image": "assets/covers/183394.jpg",
-      "description": "In Viticulture, the players find themselves in the roles of people in rustic, pre-modern Tuscany who have inherited meagre vineyards.",
-      "rating": 7.95,
-      "weight": 2.9,
-      "bestPlayers": "3-4",
-      "imageSource": "https://cf.geekdo-images.com/l_PRU2lVlX9seScRFcvFlA__original/img/gDL7OZFlzoOFgU0VYlREs8P5hCQ=/0x0/filters:format(jpeg)/pic6500949.jpg"
-    },
-    {
-      "rank": 47,
       "id": 436217,
       "name": "The Lord of the Rings: Fate of the Fellowship",
       "year": 2025,
@@ -567,19 +543,31 @@ window.BOARD_GAMES = {
       "imageSource": "https://cf.geekdo-images.com/scw36iBIad7l-rGzxPGcGg__original/img/JZKAg-ETtE7z3YbgSMPd242rCqE=/0x0/filters:format(png)/pic8662670.png"
     },
     {
-      "rank": 48,
-      "id": 324856,
-      "name": "The Crew: Mission Deep Sea",
-      "year": 2021,
-      "image": "assets/covers/324856.jpg",
-      "description": "The Crew: Mission Deep Sea plunges players into a cooperative card game unlike any other.",
-      "rating": 8.03,
-      "weight": 2.06,
+      "rank": 46,
+      "id": 390092,
+      "name": "Ticket to Ride Legacy: Legends of the West",
+      "year": 2023,
+      "image": "assets/covers/390092.jpg",
+      "description": "In Ticket to Ride Legacy: Legends of the West, players embark on twelve journeys across North America as 19th century pioneers.",
+      "rating": 8.59,
+      "weight": 2.55,
       "bestPlayers": "4",
-      "imageSource": "https://cf.geekdo-images.com/VuBqZ1sMaDAVVHF_OEJP4g__original/img/jGWxczXC_VWZofeAmlO_DkB0hCI=/0x0/filters:format(jpeg)/pic5988903.jpg"
+      "imageSource": "https://cf.geekdo-images.com/2H0pJddVJA3r6btqRNLG1g__original/img/q8N6sz7FIZkbXe_0d4RiIfM8aNU=/0x0/filters:format(png)/pic7541330.png"
     },
     {
-      "rank": 49,
+      "rank": 47,
+      "id": 183394,
+      "name": "Viticulture Essential Edition",
+      "year": 2015,
+      "image": "assets/covers/183394.jpg",
+      "description": "In Viticulture, the players find themselves in the roles of people in rustic, pre-modern Tuscany who have inherited meagre vineyards.",
+      "rating": 7.95,
+      "weight": 2.9,
+      "bestPlayers": "3-4",
+      "imageSource": "https://cf.geekdo-images.com/l_PRU2lVlX9seScRFcvFlA__original/img/gDL7OZFlzoOFgU0VYlREs8P5hCQ=/0x0/filters:format(jpeg)/pic6500949.jpg"
+    },
+    {
+      "rank": 48,
       "id": 199792,
       "name": "Everdell",
       "year": 2018,
@@ -589,6 +577,18 @@ window.BOARD_GAMES = {
       "weight": 2.84,
       "bestPlayers": "3",
       "imageSource": "https://cf.geekdo-images.com/fjE7V5LNq31yVEW_yuqI-Q__original/img/HQ1ti16wT9lqja5_h3gUfHUIcVI=/0x0/filters:format(png)/pic3918905.png"
+    },
+    {
+      "rank": 49,
+      "id": 324856,
+      "name": "The Crew: Mission Deep Sea",
+      "year": 2021,
+      "image": "assets/covers/324856.jpg",
+      "description": "The Crew: Mission Deep Sea plunges players into a cooperative card game unlike any other.",
+      "rating": 8.03,
+      "weight": 2.06,
+      "bestPlayers": "4",
+      "imageSource": "https://cf.geekdo-images.com/VuBqZ1sMaDAVVHF_OEJP4g__original/img/jGWxczXC_VWZofeAmlO_DkB0hCI=/0x0/filters:format(jpeg)/pic5988903.jpg"
     },
     {
       "rank": 50,
@@ -604,18 +604,6 @@ window.BOARD_GAMES = {
     },
     {
       "rank": 51,
-      "id": 285774,
-      "name": "Marvel Champions: The Card Game",
-      "year": 2019,
-      "image": "assets/covers/285774.jpg",
-      "description": "\"With great power, there must also come great responsibility.",
-      "rating": 8.1,
-      "weight": 2.97,
-      "bestPlayers": "1-2",
-      "imageSource": "https://cf.geekdo-images.com/kRvUgYiaOq07kC67ZK5UoQ__original/img/cqng0e4S7Cj6j6Sb49-OCggGi-8=/0x0/filters:format(jpeg)/pic4900321.jpg"
-    },
-    {
-      "rank": 52,
       "id": 414317,
       "name": "Harmonies",
       "year": 2024,
@@ -627,19 +615,19 @@ window.BOARD_GAMES = {
       "imageSource": "https://cf.geekdo-images.com/A_XP2_VN3ugyqPhezowB_w__original/img/_Rv8lSr3fC1oDRkrQleQW2H2yCs=/0x0/filters:format(png)/pic8026369.png"
     },
     {
-      "rank": 53,
-      "id": 175914,
-      "name": "Food Chain Magnate",
-      "year": 2015,
-      "image": "assets/covers/175914.jpg",
-      "description": "\"Lemonade? They want lemonade?",
-      "rating": 8.03,
-      "weight": 4.18,
-      "bestPlayers": "3-4",
-      "imageSource": "https://cf.geekdo-images.com/Wtxml94LAXsIWQCxGPS63Q__original/img/9c-MJB6x54vN5eB-1hT4XQaHtP8=/0x0/filters:format(png)/pic2649434.png"
+      "rank": 52,
+      "id": 285774,
+      "name": "Marvel Champions: The Card Game",
+      "year": 2019,
+      "image": "assets/covers/285774.jpg",
+      "description": "\"With great power, there must also come great responsibility.",
+      "rating": 8.1,
+      "weight": 2.97,
+      "bestPlayers": "1-2",
+      "imageSource": "https://cf.geekdo-images.com/kRvUgYiaOq07kC67ZK5UoQ__original/img/cqng0e4S7Cj6j6Sb49-OCggGi-8=/0x0/filters:format(jpeg)/pic4900321.jpg"
     },
     {
-      "rank": 54,
+      "rank": 53,
       "id": 247763,
       "name": "Underwater Cities",
       "year": 2018,
@@ -649,6 +637,18 @@ window.BOARD_GAMES = {
       "weight": 3.59,
       "bestPlayers": "2",
       "imageSource": "https://cf.geekdo-images.com/PwOwTVHovJAUQgghnGqCOg__original/img/1WL5-4DZi0hX76HEgsLIYRRaIh4=/0x0/filters:format(png)/pic4837710.png"
+    },
+    {
+      "rank": 54,
+      "id": 175914,
+      "name": "Food Chain Magnate",
+      "year": 2015,
+      "image": "assets/covers/175914.jpg",
+      "description": "\"Lemonade? They want lemonade?",
+      "rating": 8.03,
+      "weight": 4.18,
+      "bestPlayers": "3-4",
+      "imageSource": "https://cf.geekdo-images.com/Wtxml94LAXsIWQCxGPS63Q__original/img/9c-MJB6x54vN5eB-1hT4XQaHtP8=/0x0/filters:format(png)/pic2649434.png"
     },
     {
       "rank": 55,
@@ -741,7 +741,7 @@ window.BOARD_GAMES = {
       "year": 2024,
       "image": "assets/covers/367966.jpg",
       "description": "Plunge into the modern era, where our planet's vast interconnected ocean scape is one of the last frontiers to discover and explore.",
-      "rating": 8.21,
+      "rating": 8.2,
       "weight": 2.94,
       "bestPlayers": "3",
       "imageSource": "https://cf.geekdo-images.com/wIbevITv9W79ELP8rEZoKA__original/img/41fYEG_IYb9ECcCO24Dk4dZUNT0=/0x0/filters:format(jpeg)/pic6996584.jpg"
@@ -784,18 +784,6 @@ window.BOARD_GAMES = {
     },
     {
       "rank": 66,
-      "id": 251661,
-      "name": "Oathsworn: Into the Deepwood",
-      "year": 2022,
-      "image": "assets/covers/251661.jpg",
-      "description": "Oathsworn is a Twisting Tales Game for 1-4 players where play is focused on narrative choices and rich miniature combat encounters.",
-      "rating": 8.73,
-      "weight": 3.7,
-      "bestPlayers": "2 or 4",
-      "imageSource": "https://cf.geekdo-images.com/dezQ4YjF03lZVxTdI-UJYw__original/img/smV4u2r1moRbzsSTzykECb06Mpo=/0x0/filters:format(jpeg)/pic6863204.jpg"
-    },
-    {
-      "rank": 67,
       "id": 31260,
       "name": "Agricola",
       "year": 2007,
@@ -805,6 +793,18 @@ window.BOARD_GAMES = {
       "weight": 3.64,
       "bestPlayers": "3-4",
       "imageSource": "https://cf.geekdo-images.com/3L6ZtOll9W5O6-3-EwSMyw__original/img/V37KuMJlCzpxAilzN39BzeLvc9Q=/0x0/filters:format(jpeg)/pic1899157.jpg"
+    },
+    {
+      "rank": 67,
+      "id": 251661,
+      "name": "Oathsworn: Into the Deepwood",
+      "year": 2022,
+      "image": "assets/covers/251661.jpg",
+      "description": "Oathsworn is a Twisting Tales Game for 1-4 players where play is focused on narrative choices and rich miniature combat encounters.",
+      "rating": 8.73,
+      "weight": 3.7,
+      "bestPlayers": "2 or 4",
+      "imageSource": "https://cf.geekdo-images.com/dezQ4YjF03lZVxTdI-UJYw__original/img/smV4u2r1moRbzsSTzykECb06Mpo=/0x0/filters:format(jpeg)/pic6863204.jpg"
     },
     {
       "rank": 68,
@@ -861,7 +861,7 @@ window.BOARD_GAMES = {
       "year": 2023,
       "image": "assets/covers/371942.jpg",
       "description": "The heron flies over the Himeji sky while the Daimyo, from the top of the castle, watches his servants move.",
-      "rating": 7.98,
+      "rating": 7.97,
       "weight": 3.08,
       "bestPlayers": "3",
       "imageSource": "https://cf.geekdo-images.com/qXT1U-nFh9PE8ujfdmI7dA__original/img/jzmifZJ0Sg2Js7hmQjzX7bEHVBY=/0x0/filters:format(jpeg)/pic7754663.jpg"
@@ -880,18 +880,6 @@ window.BOARD_GAMES = {
     },
     {
       "rank": 74,
-      "id": 221107,
-      "name": "Pandemic Legacy: Season 2",
-      "year": 2017,
-      "image": "assets/covers/221107.jpg",
-      "description": "Description from the publisher: The world almost ended 71 years ago...",
-      "rating": 8.01,
-      "weight": 3.25,
-      "bestPlayers": "4",
-      "imageSource": "https://cf.geekdo-images.com/Qtkb-UTvHa0-kxt_MK1nKw__original/img/wJiRr7lBmWSKcRS3lPpvKIPMgQQ=/0x0/filters:format(jpeg)/pic3763549.jpg"
-    },
-    {
-      "rank": 75,
       "id": 337627,
       "name": "Voidfall",
       "year": 2023,
@@ -901,6 +889,18 @@ window.BOARD_GAMES = {
       "weight": 4.63,
       "bestPlayers": "1",
       "imageSource": "https://cf.geekdo-images.com/hItZjdDTNuaCZ7fEztwcUQ__original/img/gIhusTrYRr_2JQGEv0zuSgLtuUo=/0x0/filters:format(jpeg)/pic6153324.jpg"
+    },
+    {
+      "rank": 75,
+      "id": 221107,
+      "name": "Pandemic Legacy: Season 2",
+      "year": 2017,
+      "image": "assets/covers/221107.jpg",
+      "description": "Description from the publisher: The world almost ended 71 years ago...",
+      "rating": 8.01,
+      "weight": 3.25,
+      "bestPlayers": "4",
+      "imageSource": "https://cf.geekdo-images.com/Qtkb-UTvHa0-kxt_MK1nKw__original/img/wJiRr7lBmWSKcRS3lPpvKIPMgQQ=/0x0/filters:format(jpeg)/pic3763549.jpg"
     },
     {
       "rank": 76,
@@ -928,18 +928,6 @@ window.BOARD_GAMES = {
     },
     {
       "rank": 78,
-      "id": 255984,
-      "name": "Sleeping Gods",
-      "year": 2021,
-      "image": "assets/covers/255984.jpg",
-      "description": "\"Are the stars unfamiliar here? \" she asked, and the sky grew suddenly dark, the star's patterns alien and exotic.",
-      "rating": 8.07,
-      "weight": 3.25,
-      "bestPlayers": "1-2",
-      "imageSource": "https://cf.geekdo-images.com/Zdt8l4oTBpFICsMyNof7Jg__original/img/-okZ810RkA8fKKhIeZyX4cnqmbE=/0x0/filters:format(png)/pic5975244.png"
-    },
-    {
-      "rank": 79,
       "id": 216132,
       "name": "Clans of Caledonia",
       "year": 2017,
@@ -949,6 +937,18 @@ window.BOARD_GAMES = {
       "weight": 3.47,
       "bestPlayers": "4",
       "imageSource": "https://cf.geekdo-images.com/SPuwc6RJ6y4PnTH36Pegsg__original/img/GcuvCavv-ZZP5_O1kCTrZELuZdY=/0x0/filters:format(png)/pic3511783.png"
+    },
+    {
+      "rank": 79,
+      "id": 255984,
+      "name": "Sleeping Gods",
+      "year": 2021,
+      "image": "assets/covers/255984.jpg",
+      "description": "\"Are the stars unfamiliar here? \" she asked, and the sky grew suddenly dark, the star's patterns alien and exotic.",
+      "rating": 8.07,
+      "weight": 3.25,
+      "bestPlayers": "1-2",
+      "imageSource": "https://cf.geekdo-images.com/Zdt8l4oTBpFICsMyNof7Jg__original/img/-okZ810RkA8fKKhIeZyX4cnqmbE=/0x0/filters:format(png)/pic5975244.png"
     },
     {
       "rank": 80,
@@ -982,7 +982,7 @@ window.BOARD_GAMES = {
       "image": "assets/covers/244521.jpg",
       "description": "In Quacks, which was first released as The Quacks of Quedlinburg, players are charlatans — or quack doctors — each making their own secret brew by adding ingredients one at a time.",
       "rating": 7.8,
-      "weight": 1.94,
+      "weight": 1.95,
       "bestPlayers": "4",
       "imageSource": "https://cf.geekdo-images.com/B1bLRWzTASZ-xx9NoAE79A__original/img/HulJk6gFzp_bxl0wzc2XEMq8NLM=/0x0/filters:format(png)/pic8780293.png"
     },
@@ -1012,6 +1012,18 @@ window.BOARD_GAMES = {
     },
     {
       "rank": 85,
+      "id": 200680,
+      "name": "Agricola (Revised Edition)",
+      "year": 2016,
+      "image": "assets/covers/200680.jpg",
+      "description": "Updated and streamlined for a new generation of players, Agricola, the award-winning and highly acclaimed game by Uwe Rosenberg, features a revised rulebook and gameplay, wood…",
+      "rating": 7.95,
+      "weight": 3.45,
+      "bestPlayers": "3-4",
+      "imageSource": "https://cf.geekdo-images.com/YCGWJMFwOI5efji2RJ2mSw__original/img/jC_He46LcIcKWU-kSwkYdr9Z45E=/0x0/filters:format(jpeg)/pic8093340.jpg"
+    },
+    {
+      "rank": 86,
       "id": 124742,
       "name": "Android: Netrunner",
       "year": 2012,
@@ -1023,7 +1035,7 @@ window.BOARD_GAMES = {
       "imageSource": "https://cf.geekdo-images.com/2ewHIIG_TRq8bYlqk0jIMw__original/img/cassW39WF2QrPImJF59efADAmM0=/0x0/filters:format(jpeg)/pic3738560.jpg"
     },
     {
-      "rank": 86,
+      "rank": 87,
       "id": 125153,
       "name": "The Gallerist",
       "year": 2015,
@@ -1033,18 +1045,6 @@ window.BOARD_GAMES = {
       "weight": 4.21,
       "bestPlayers": "3-4",
       "imageSource": "https://cf.geekdo-images.com/ie1GSt1XV04sXQXt-3O1UQ__original/img/59dZRZePEgtcupkRSA2zohZuHpM=/0x0/filters:format(png)/pic2503200.png"
-    },
-    {
-      "rank": 87,
-      "id": 200680,
-      "name": "Agricola (Revised Edition)",
-      "year": 2016,
-      "image": "assets/covers/200680.jpg",
-      "description": "Updated and streamlined for a new generation of players, Agricola, the award-winning and highly acclaimed game by Uwe Rosenberg, features a revised rulebook and gameplay, wood…",
-      "rating": 7.95,
-      "weight": 3.45,
-      "bestPlayers": "3-4",
-      "imageSource": "https://cf.geekdo-images.com/YCGWJMFwOI5efji2RJ2mSw__original/img/jC_He46LcIcKWU-kSwkYdr9Z45E=/0x0/filters:format(jpeg)/pic8093340.jpg"
     },
     {
       "rank": 88,
@@ -1084,18 +1084,6 @@ window.BOARD_GAMES = {
     },
     {
       "rank": 91,
-      "id": 276025,
-      "name": "Maracaibo",
-      "year": 2019,
-      "image": "assets/covers/276025.jpg",
-      "description": "Maracaibo, a strategy game for 1-4 players by Alexander Pfister, is set in the Caribbean during the 17th century.",
-      "rating": 7.93,
-      "weight": 3.92,
-      "bestPlayers": "3",
-      "imageSource": "https://cf.geekdo-images.com/rMNa0k05zMdKgSEp26Q3Tw__original/img/yhnCcq9UplffqjSCe08mjTFvgOM=/0x0/filters:format(jpeg)/pic4917407.jpg"
-    },
-    {
-      "rank": 92,
       "id": 332772,
       "name": "Revive",
       "year": 2022,
@@ -1107,7 +1095,7 @@ window.BOARD_GAMES = {
       "imageSource": "https://cf.geekdo-images.com/V0OZ9QR0pC9G5t5i9MoZTQ__original/img/NxxAoxVxMNkDGEkD3aoobPL14dI=/0x0/filters:format(jpeg)/pic6950224.jpg"
     },
     {
-      "rank": 93,
+      "rank": 92,
       "id": 277659,
       "name": "Final Girl Core Box",
       "year": 2021,
@@ -1117,6 +1105,18 @@ window.BOARD_GAMES = {
       "weight": 2.77,
       "bestPlayers": "1",
       "imageSource": "https://cf.geekdo-images.com/TUtzY-F7gKTIKm9y8e1AQw__original/img/vpBmnZOOyLZA4va7N6S8j9NyGPQ=/0x0/filters:format(jpeg)/pic6520382.jpg"
+    },
+    {
+      "rank": 93,
+      "id": 276025,
+      "name": "Maracaibo",
+      "year": 2019,
+      "image": "assets/covers/276025.jpg",
+      "description": "Maracaibo, a strategy game for 1-4 players by Alexander Pfister, is set in the Caribbean during the 17th century.",
+      "rating": 7.93,
+      "weight": 3.92,
+      "bestPlayers": "3",
+      "imageSource": "https://cf.geekdo-images.com/rMNa0k05zMdKgSEp26Q3Tw__original/img/yhnCcq9UplffqjSCe08mjTFvgOM=/0x0/filters:format(jpeg)/pic4917407.jpg"
     },
     {
       "rank": 94,
@@ -1138,7 +1138,7 @@ window.BOARD_GAMES = {
       "image": "assets/covers/209010.jpg",
       "description": "Mechs vs. Minions is a cooperative tabletop campaign for 2-4 players.",
       "rating": 7.94,
-      "weight": 2.45,
+      "weight": 2.46,
       "bestPlayers": "4",
       "imageSource": "https://cf.geekdo-images.com/n4J5LebMj0DQD016qW7ABw__original/img/KDP4s1942J-T52OEytY2VpUWZC0=/0x0/filters:format(jpeg)/pic3184103.jpg"
     },
@@ -1155,13 +1155,13 @@ window.BOARD_GAMES = {
       "imageSource": "https://cf.geekdo-images.com/LenzJBOHboAGU0cUIqAZPQ__original/img/-dnx4zkvdOn3CMVHpXIfESazj40=/0x0/filters:format(jpeg)/pic2931007.jpg"
     },
     {
-      "rank": 97,
+      "rank": 98,
       "id": 284083,
       "name": "The Crew: The Quest for Planet Nine",
       "year": 2019,
       "image": "assets/covers/284083.jpg",
       "description": "In the co-operative trick-taking game The Crew: The Quest for Planet Nine, the players set out as astronauts on an uncertain space adventure.",
-      "rating": 7.75,
+      "rating": 7.74,
       "weight": 1.97,
       "bestPlayers": "4",
       "imageSource": "https://cf.geekdo-images.com/98LnQShydr11OBKS46xY-Q__original/img/Q-ZkgnuBu9OTBr7J3qnqPjqamAE=/0x0/filters:format(jpeg)/pic5687013.jpg"
@@ -1186,7 +1186,7 @@ window.BOARD_GAMES = {
       "image": "assets/covers/230802.jpg",
       "description": "Introduced by the Moors, azulejos (originally white and blue ceramic tiles) were fully embraced by the Portuguese when their king Manuel I, on a visit to the Alhambra palace in…",
       "rating": 7.71,
-      "weight": 1.77,
+      "weight": 1.78,
       "bestPlayers": "2",
       "imageSource": "https://cf.geekdo-images.com/aPSHJO0d0XOpQR5X-wJonw__original/img/AkbtYVc6xXJF3c9EUrakklcclKw=/0x0/filters:format(png)/pic6973671.png"
     },
