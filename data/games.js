@@ -1,6 +1,6 @@
 window.BOARD_GAMES = {
   "source": "boardgamegeek",
-  "updated": "2026-12-07",
+  "updated": "2026-12-15",
   "games": [
     {
       "rank": 1,
@@ -20,7 +20,7 @@ window.BOARD_GAMES = {
       "name": "Ark Nova",
       "year": 2021,
       "image": "assets/covers/342942.jpg",
-      "description": "In Ark Nova, you will plan and design a modern, scientifically managed zoo.",
+      "description": "Ark Nova lässt euch einen modernen, wissenschaftlich geführten Zoo planen und gestalten.",
       "rating": 8.54,
       "weight": 3.8,
       "bestPlayers": "2",
@@ -81,7 +81,7 @@ window.BOARD_GAMES = {
       "year": 2017,
       "image": "assets/covers/233078.jpg",
       "description": "Twilight Imperium (Fourth Edition) is a game of galactic conquest in which three to six players each take on the role of one of seventeen factions vying for galactic domination…",
-      "rating": 8.56,
+      "rating": 8.55,
       "weight": 4.37,
       "bestPlayers": "6",
       "imageSource": "https://cf.geekdo-images.com/_Ppn5lssO5OaildSE-FgFA__original/img/kVpZ0Maa_LeQGWxOqsYKP3N4KUY=/0x0/filters:format(jpeg)/pic3727516.jpg"
@@ -166,7 +166,7 @@ window.BOARD_GAMES = {
       "image": "assets/covers/418059.jpg",
       "description": "In SETI: Search for Extraterrestrial Intelligence, you lead a scientific institution tasked with searching for traces of life beyond planet Earth.",
       "rating": 8.41,
-      "weight": 3.84,
+      "weight": 3.85,
       "bestPlayers": "3",
       "imageSource": "https://cf.geekdo-images.com/_BUXOVRDU9g_eRwgpR5ZZw__original/img/28ob2JiASW8iX8XoVzp5Y25-h24=/0x0/filters:format(jpeg)/pic8160466.jpg"
     },
@@ -406,7 +406,7 @@ window.BOARD_GAMES = {
       "image": "assets/covers/237182.jpg",
       "description": "Root is a game of adventure and war in which 2 to 4 (1 to 6 with the 'Riverfolk' expansion, 2-6 with the 'Underworld', or 'Marauder' expansions) players battle for control of a…",
       "rating": 8.07,
-      "weight": 3.84,
+      "weight": 3.85,
       "bestPlayers": "4",
       "imageSource": "https://cf.geekdo-images.com/JUAUWaVUzeBgzirhZNmHHw__original/img/E0s2LvtFA1L5YKk-_44D4u2VD2s=/0x0/filters:format(jpeg)/pic4254509.jpg"
     },
@@ -520,18 +520,6 @@ window.BOARD_GAMES = {
     },
     {
       "rank": 44,
-      "id": 521,
-      "name": "Crokinole",
-      "year": 1876,
-      "image": "assets/covers/521.jpg",
-      "description": "Crokinole is a traditional two- or four-player dexterity game, played on a circular wooden board, with 3 rings and an inner recessed 'bullseye'.",
-      "rating": 8.07,
-      "weight": 1.23,
-      "bestPlayers": "2 or 4",
-      "imageSource": "https://cf.geekdo-images.com/DOwZ7_Q1w68iBhARcDAxig__original/img/0E7UQ_sXErRusbZVixlIiN8MIJQ=/0x0/filters:format(jpeg)/pic8549797.jpg"
-    },
-    {
-      "rank": 45,
       "id": 436217,
       "name": "The Lord of the Rings: Fate of the Fellowship",
       "year": 2025,
@@ -541,6 +529,18 @@ window.BOARD_GAMES = {
       "weight": 3.11,
       "bestPlayers": "3",
       "imageSource": "https://cf.geekdo-images.com/scw36iBIad7l-rGzxPGcGg__original/img/JZKAg-ETtE7z3YbgSMPd242rCqE=/0x0/filters:format(png)/pic8662670.png"
+    },
+    {
+      "rank": 45,
+      "id": 521,
+      "name": "Crokinole",
+      "year": 1876,
+      "image": "assets/covers/521.jpg",
+      "description": "Crokinole is a traditional two- or four-player dexterity game, played on a circular wooden board, with 3 rings and an inner recessed 'bullseye'.",
+      "rating": 8.07,
+      "weight": 1.23,
+      "bestPlayers": "2 or 4",
+      "imageSource": "https://cf.geekdo-images.com/DOwZ7_Q1w68iBhARcDAxig__original/img/0E7UQ_sXErRusbZVixlIiN8MIJQ=/0x0/filters:format(jpeg)/pic8549797.jpg"
     },
     {
       "rank": 46,
@@ -705,7 +705,7 @@ window.BOARD_GAMES = {
       "year": 2020,
       "image": "assets/covers/184267.jpg",
       "description": "Following the success of unmanned rover missions, the United Nations established the Department of Operations and Mars Exploration (D.",
-      "rating": 8.16,
+      "rating": 8.15,
       "weight": 4.62,
       "bestPlayers": "3",
       "imageSource": "https://cf.geekdo-images.com/Nm0Iw8NoiM9V8IsifimGBw__original/img/GNjjsgxq7wYO9pSIteDJe6Sxt00=/0x0/filters:format(jpeg)/pic4357658.jpg"
@@ -760,18 +760,6 @@ window.BOARD_GAMES = {
     },
     {
       "rank": 64,
-      "id": 102794,
-      "name": "Caverna: The Cave Farmers",
-      "year": 2013,
-      "image": "assets/covers/102794.jpg",
-      "description": "Following along the same lines as its predecessor (Agricola), Caverna: The Cave Farmers is a worker-placement game at heart, with a focus on farming.",
-      "rating": 7.92,
-      "weight": 3.78,
-      "bestPlayers": "4",
-      "imageSource": "https://cf.geekdo-images.com/EAqbd46lFxo-7GumlO8U4w__original/img/oNM6bkDbjww-7nKZX-WYYmPxRws=/0x0/filters:format(jpeg)/pic5598833.jpg"
-    },
-    {
-      "rank": 65,
       "id": 185343,
       "name": "Anachrony",
       "year": 2017,
@@ -781,6 +769,18 @@ window.BOARD_GAMES = {
       "weight": 4,
       "bestPlayers": "3",
       "imageSource": "https://cf.geekdo-images.com/31quLNzteInnevVRAABoow__original/img/3KfMPSj7jjhG0g5lQBsO-bn67D0=/0x0/filters:format(jpeg)/pic3499707.jpg"
+    },
+    {
+      "rank": 65,
+      "id": 102794,
+      "name": "Caverna: The Cave Farmers",
+      "year": 2013,
+      "image": "assets/covers/102794.jpg",
+      "description": "Following along the same lines as its predecessor (Agricola), Caverna: The Cave Farmers is a worker-placement game at heart, with a focus on farming.",
+      "rating": 7.92,
+      "weight": 3.78,
+      "bestPlayers": "4",
+      "imageSource": "https://cf.geekdo-images.com/EAqbd46lFxo-7GumlO8U4w__original/img/oNM6bkDbjww-7nKZX-WYYmPxRws=/0x0/filters:format(jpeg)/pic5598833.jpg"
     },
     {
       "rank": 66,
@@ -801,7 +801,7 @@ window.BOARD_GAMES = {
       "year": 2022,
       "image": "assets/covers/251661.jpg",
       "description": "Oathsworn is a Twisting Tales Game for 1-4 players where play is focused on narrative choices and rich miniature combat encounters.",
-      "rating": 8.73,
+      "rating": 8.72,
       "weight": 3.7,
       "bestPlayers": "2 or 4",
       "imageSource": "https://cf.geekdo-images.com/dezQ4YjF03lZVxTdI-UJYw__original/img/smV4u2r1moRbzsSTzykECb06Mpo=/0x0/filters:format(jpeg)/pic6863204.jpg"
@@ -861,7 +861,7 @@ window.BOARD_GAMES = {
       "year": 2023,
       "image": "assets/covers/371942.jpg",
       "description": "The heron flies over the Himeji sky while the Daimyo, from the top of the castle, watches his servants move.",
-      "rating": 7.97,
+      "rating": 7.98,
       "weight": 3.08,
       "bestPlayers": "3",
       "imageSource": "https://cf.geekdo-images.com/qXT1U-nFh9PE8ujfdmI7dA__original/img/jzmifZJ0Sg2Js7hmQjzX7bEHVBY=/0x0/filters:format(jpeg)/pic7754663.jpg"
@@ -885,7 +885,7 @@ window.BOARD_GAMES = {
       "year": 2023,
       "image": "assets/covers/337627.jpg",
       "description": "For centuries, the Novarchs, descendants of the royal House of Novarchon, have ruled with an iron fist over the feudalistic galactic empire of humankind, the Domineum.",
-      "rating": 8.5,
+      "rating": 8.49,
       "weight": 4.63,
       "bestPlayers": "1",
       "imageSource": "https://cf.geekdo-images.com/hItZjdDTNuaCZ7fEztwcUQ__original/img/gIhusTrYRr_2JQGEv0zuSgLtuUo=/0x0/filters:format(jpeg)/pic6153324.jpg"
@@ -968,7 +968,7 @@ window.BOARD_GAMES = {
       "name": "Bomb Busters",
       "year": 2024,
       "image": "assets/covers/413246.jpg",
-      "description": "There is a bomb full of wires and the countdown has started...",
+      "description": "Bomb Busters Eine Bombe voller Drähte – und der Countdown läuft bereits!",
       "rating": 8.02,
       "weight": 2.01,
       "bestPlayers": "4",
@@ -1012,18 +1012,6 @@ window.BOARD_GAMES = {
     },
     {
       "rank": 85,
-      "id": 200680,
-      "name": "Agricola (Revised Edition)",
-      "year": 2016,
-      "image": "assets/covers/200680.jpg",
-      "description": "Updated and streamlined for a new generation of players, Agricola, the award-winning and highly acclaimed game by Uwe Rosenberg, features a revised rulebook and gameplay, wood…",
-      "rating": 7.95,
-      "weight": 3.45,
-      "bestPlayers": "3-4",
-      "imageSource": "https://cf.geekdo-images.com/YCGWJMFwOI5efji2RJ2mSw__original/img/jC_He46LcIcKWU-kSwkYdr9Z45E=/0x0/filters:format(jpeg)/pic8093340.jpg"
-    },
-    {
-      "rank": 86,
       "id": 124742,
       "name": "Android: Netrunner",
       "year": 2012,
@@ -1033,6 +1021,18 @@ window.BOARD_GAMES = {
       "weight": 3.42,
       "bestPlayers": "2",
       "imageSource": "https://cf.geekdo-images.com/2ewHIIG_TRq8bYlqk0jIMw__original/img/cassW39WF2QrPImJF59efADAmM0=/0x0/filters:format(jpeg)/pic3738560.jpg"
+    },
+    {
+      "rank": 86,
+      "id": 200680,
+      "name": "Agricola (Revised Edition)",
+      "year": 2016,
+      "image": "assets/covers/200680.jpg",
+      "description": "Updated and streamlined for a new generation of players, Agricola, the award-winning and highly acclaimed game by Uwe Rosenberg, features a revised rulebook and gameplay, wood…",
+      "rating": 7.95,
+      "weight": 3.45,
+      "bestPlayers": "3-4",
+      "imageSource": "https://cf.geekdo-images.com/YCGWJMFwOI5efji2RJ2mSw__original/img/jC_He46LcIcKWU-kSwkYdr9Z45E=/0x0/filters:format(jpeg)/pic8093340.jpg"
     },
     {
       "rank": 87,
@@ -1065,7 +1065,7 @@ window.BOARD_GAMES = {
       "year": 2022,
       "image": "assets/covers/366161.jpg",
       "description": "Wingspan: Asia introduces the diverse and vibrant birds of the Asian continent.",
-      "rating": 8.21,
+      "rating": 8.2,
       "weight": 2.63,
       "bestPlayers": "2",
       "imageSource": "https://cf.geekdo-images.com/h1dRxq4lNMpuSUSGdgCmfA__original/img/MSX7waTxS81SiyxAmmCJFFWAl1I=/0x0/filters:format(jpeg)/pic7107431.jpg"
@@ -1096,18 +1096,6 @@ window.BOARD_GAMES = {
     },
     {
       "rank": 92,
-      "id": 277659,
-      "name": "Final Girl Core Box",
-      "year": 2021,
-      "image": "assets/covers/277659.jpg",
-      "description": "Playing on a famous horror movie trope, Final Girl is a solitaire-only game that puts the player in the shoes of a female protagonist who must kill the slasher if she wants to…",
-      "rating": 8.2,
-      "weight": 2.77,
-      "bestPlayers": "1",
-      "imageSource": "https://cf.geekdo-images.com/TUtzY-F7gKTIKm9y8e1AQw__original/img/vpBmnZOOyLZA4va7N6S8j9NyGPQ=/0x0/filters:format(jpeg)/pic6520382.jpg"
-    },
-    {
-      "rank": 93,
       "id": 276025,
       "name": "Maracaibo",
       "year": 2019,
@@ -1117,6 +1105,18 @@ window.BOARD_GAMES = {
       "weight": 3.92,
       "bestPlayers": "3",
       "imageSource": "https://cf.geekdo-images.com/rMNa0k05zMdKgSEp26Q3Tw__original/img/yhnCcq9UplffqjSCe08mjTFvgOM=/0x0/filters:format(jpeg)/pic4917407.jpg"
+    },
+    {
+      "rank": 93,
+      "id": 277659,
+      "name": "Final Girl Core Box",
+      "year": 2021,
+      "image": "assets/covers/277659.jpg",
+      "description": "Playing on a famous horror movie trope, Final Girl is a solitaire-only game that puts the player in the shoes of a female protagonist who must kill the slasher if she wants to…",
+      "rating": 8.2,
+      "weight": 2.77,
+      "bestPlayers": "1",
+      "imageSource": "https://cf.geekdo-images.com/TUtzY-F7gKTIKm9y8e1AQw__original/img/vpBmnZOOyLZA4va7N6S8j9NyGPQ=/0x0/filters:format(jpeg)/pic6520382.jpg"
     },
     {
       "rank": 94,
@@ -1143,7 +1143,7 @@ window.BOARD_GAMES = {
       "imageSource": "https://cf.geekdo-images.com/n4J5LebMj0DQD016qW7ABw__original/img/KDP4s1942J-T52OEytY2VpUWZC0=/0x0/filters:format(jpeg)/pic3184103.jpg"
     },
     {
-      "rank": 96,
+      "rank": 97,
       "id": 55690,
       "name": "Kingdom Death: Monster",
       "year": 2015,
@@ -1186,7 +1186,7 @@ window.BOARD_GAMES = {
       "image": "assets/covers/230802.jpg",
       "description": "Introduced by the Moors, azulejos (originally white and blue ceramic tiles) were fully embraced by the Portuguese when their king Manuel I, on a visit to the Alhambra palace in…",
       "rating": 7.71,
-      "weight": 1.78,
+      "weight": 1.77,
       "bestPlayers": "2",
       "imageSource": "https://cf.geekdo-images.com/aPSHJO0d0XOpQR5X-wJonw__original/img/AkbtYVc6xXJF3c9EUrakklcclKw=/0x0/filters:format(png)/pic6973671.png"
     },
